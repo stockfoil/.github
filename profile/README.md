@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://stockfoil.org">stockfoil.org</a> ·
   <a href="https://stockfoil.org/app.html">Counting house</a> ·
-  <a href="https://www.npmjs.com/~stockfoil">npm</a> ·
+  <a href="https://www.npmjs.com/package/stockfoil-mcp">stockfoil-mcp</a> ·
   X (coming soon) ·
   United States
 </p>
@@ -26,7 +26,8 @@ The vault checks every limit again after the trades, and reverts the whole rebal
 ### Where it stands
 
 - Contracts written, 21 Foundry tests pass
-- MCP server for Claude and other agents: read the index, simulate a personal sub-index, run the clerks' review, build unsigned deposits
+- MCP server on npm, **[stockfoil-mcp](https://www.npmjs.com/package/stockfoil-mcp)**: read the index, simulate a personal sub-index, run the clerks' review, build unsigned deposits.
+  `claude mcp add stockfoil -- npx -y stockfoil-mcp`
 - Live agents on the Claude API, with real FRED and market data
 - **Not deployed and not audited.** The site's numbers are a labelled simulation. Nothing here is an offer or investment advice; stock tokens on Robinhood Chain aren't available in every country.
 
