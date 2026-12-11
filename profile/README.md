@@ -6,7 +6,7 @@
   <a href="https://stockfoil.org">stockfoil.org</a> ·
   <a href="https://stockfoil.org/app.html">Counting house</a> ·
   <a href="https://www.npmjs.com/package/stockfoil-mcp">stockfoil-mcp</a> ·
-  X (coming soon) ·
+  <a href="https://x.com/stockfoil">X @stockfoil</a> ·
   United States
 </p>
 
